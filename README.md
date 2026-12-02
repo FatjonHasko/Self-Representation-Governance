@@ -98,7 +98,7 @@ The full 36-chapter Self-Representation Governance System is available in four e
 
 **Albanian — Albania-Specific White Paper**
 
-[VetëPërfaqësimi — Shqip](Vet%C3%ABP%C3%ABrfaq%C3%ABsim%20-Shqip.pdf)
+[VetëPërfaqësimi — Shqip](Vete%CC%88Pe%CC%88rfaqe%CC%88sim%20-Shqip.pdf)
 
 **English — Albania-Specific White Paper**
 
@@ -108,7 +108,7 @@ The full 36-chapter Self-Representation Governance System is available in four e
 
 **Albanian — Universal Governance Framework**
 
-[VetëPërfaqësimi Universal — Shqip](Vet%C3%ABP%C3%ABrfaq%C3%ABsimi%20Universal%20-%20Shqip.pdf)
+[VetëPërfaqësimi Universal — Shqip](Vete%CC%88Pe%CC%88rfaqe%CC%88simi%20Universal%20-%20Shqip.pdf)
 
 **English — Universal Governance Framework**
 

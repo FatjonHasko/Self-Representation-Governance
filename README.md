@@ -5,7 +5,7 @@
 ### The Architecture of a Leaderless State Through Pure Direct Democracy for the Republic of Albania
 
 **Founder, Author and Architect:** Fatjon Hasko (Zëri)  
-**Original Publication Date:** November 6, 2026  
+**Original Publication Date:** November 3, 2026  
 **Original Country-Specific Design:** Republic of Albania  
 **Governance Model:** Pure Direct Democracy Through Self-Representation
 
@@ -88,31 +88,31 @@ It represents a modern application of the ancient principle of direct democracy,
 
 # 5. Published White Papers
 
-The full 35-chapter Self-Representation Governance System is available in four editions, alongside the original white paper concept.
+The full 36-chapter Self-Representation Governance System is available in four editions, alongside the original white paper concept.
 
 ### Original White Paper Concept
 
 [Read the Original Concept](White%20paper%20Shkrimi%20original%20-Fatjon-Hasko.pdf)
 
-### Republic of Albania — 35-Chapter Editions
-
-**English — Albania-Specific White Paper**
-
-[Read the English White Paper](https://github.com/FatjonHasko/Self-Representation-Governance/blob/main/Self_Representation.new.pdf)
+### Republic of Albania — 36-Chapter Editions
 
 **Albanian — Albania-Specific White Paper**
 
-[Read the Albanian White Paper](Albania_Albanian.pdf)
+[VetëPërfaqësimi — Shqip](Vet%C3%ABP%C3%ABrfaq%C3%ABsimi%20%E2%80%94%20Shqip.pdf)
 
-### Universal — 35-Chapter Editions
+**English — Albania-Specific White Paper**
 
-**English — Universal Governance Framework**
+[Self-Representation — English](Self-Representation%20%E2%80%94%20English.pdf)
 
-[Read the Universal English Edition](https://github.com/FatjonHasko/Self-Representation-Governance/blob/main/Universal%20Self-Representation%20New%20.pdf)
+### Universal — 36-Chapter Editions
 
 **Albanian — Universal Governance Framework**
 
-[Read the Universal Albanian Edition](Universal_Albanian.pdf)
+[VetëPërfaqësimi Universal — Shqip](Vet%C3%ABP%C3%ABrfaq%C3%ABsimi%20Universal%20%E2%80%94%20Shqip.pdf)
+
+**English — Universal Governance Framework**
+
+[Universal Self-Representation — English](Universal%20Self-Representation%20%E2%80%94%20English.pdf)
 
 These documents present the Albania-specific constitutional design and its universal adaptation in both languages. Earlier editions remain part of the repository's publication history.
 
@@ -122,7 +122,7 @@ These documents present the Albania-specific constitutional design and its unive
 
 Founder, Author and Architect of the Self-Representation Governance System.
 
-**Original Publication Date:** November 6, 2026.
+**Original Publication Date:** November 3, 2026.
 
 **Official Website:**  
 [https://www.eagleunit.com/](https://www.eagleunit.com/)
